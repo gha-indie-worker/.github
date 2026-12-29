@@ -7,11 +7,10 @@ __pycache__/
 .ruff_cache/
 .test-org-isolation/
 *.pyc
+
+# Sanctioned scratch locations - AGENTS.md requires both, trailing-slash form
 node_modules/
 .astro/
 dist/
 playwright-report/
 test-results/
-# Sanctioned scratch locations - AGENTS.md requires both, trailing-slash form
-tmp/
-temp/
