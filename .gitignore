@@ -6,3 +6,12 @@ __pycache__/
 *.py[cod]
 .ruff_cache/
 .test-org-isolation/
+
+# Sanctioned scratch locations - AGENTS.md requires both, trailing-slash form
+tmp/
+temp/
+node_modules/
+.astro/
+dist/
+playwright-report/
+test-results/
